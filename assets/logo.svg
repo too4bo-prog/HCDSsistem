@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320" role="img" aria-label="姫路中央自動車学院">
+  <rect width="320" height="320" rx="56" fill="#126c78"/>
+  <circle cx="160" cy="128" r="74" fill="#ffffff"/>
+  <path d="M91 154h138c12 0 22 10 22 22v30H69v-30c0-12 10-22 22-22z" fill="#ffffff"/>
+  <path d="M115 135h90l24 34H91l24-34z" fill="#126c78"/>
+  <circle cx="113" cy="206" r="17" fill="#126c78"/>
+  <circle cx="207" cy="206" r="17" fill="#126c78"/>
+  <text x="160" y="280" fill="#ffffff" text-anchor="middle" font-family="system-ui, sans-serif" font-size="28" font-weight="700">姫路中央</text>
+</svg>

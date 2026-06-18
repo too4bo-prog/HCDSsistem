@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>姫路中央自動車学院 管理画面</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="admin-shell">
+      <section class="admin-header" aria-label="管理画面の説明">
+        <div>
+          <p class="eyebrow">Himeji Chuo Driving School</p>
+          <h1>案内文 管理画面</h1>
+          <p>受付スタッフが案内カテゴリを追加・編集できます。保存した内容はこのブラウザで確認できます。正式に共有する場合は「JSONを書き出す」で保存し、`guide-data.json` と差し替えてください。</p>
+        </div>
+        <div class="admin-nav">
+          <a href="./index.html">受付画面</a>
+          <button class="primary-action" type="button" id="exportButton">JSONを書き出す</button>
+        </div>
+      </section>
+
+      <section class="admin-layout">
+        <aside class="admin-panel">
+          <h2>案内一覧</h2>
+          <div class="guide-admin-list" id="guideAdminList"></div>
+          <div class="form-actions">
+            <button class="primary-action" type="button" id="newGuideButton">新しい案内を追加</button>
+          </div>
+        </aside>
+
+        <section class="admin-panel" aria-label="案内編集">
+          <h2 id="formHeading">案内を編集</h2>
+          <form class="guide-form" id="guideForm">
+            <div class="form-grid">
+              <div class="field full">
+                <label for="guideId">管理用ID</label>
+                <input id="guideId" name="guideId" autocomplete="off" required>
+              </div>
+
+              <div class="field">
+                <label for="titleJa">タイトル 日本語</label>
+                <input id="titleJa" name="titleJa" required>
+              </div>
+              <div class="field">
+                <label for="titleEn">Title English</label>
+                <input id="titleEn" name="titleEn" required>
+              </div>
+              <div class="field">
+                <label for="titleZh">标题 中文</label>
+                <input id="titleZh" name="titleZh" required>
+              </div>
+              <div class="field">
+                <label for="titleVi">Tiêu đề Tiếng Việt</label>
+                <input id="titleVi" name="titleVi" required>
+              </div>
+              <div class="field">
+                <label for="titleNe">शीर्षक नेपाली</label>
+                <input id="titleNe" name="titleNe" required>
+              </div>
+              <div class="field">
+                <label for="titleMy">ခေါင်းစဉ် မြန်မာ</label>
+                <input id="titleMy" name="titleMy" required>
+              </div>
+
+              <div class="field">
+                <label for="textJa">案内文 日本語</label>
+                <textarea id="textJa" name="textJa" required></textarea>
+              </div>
+              <div class="field">
+                <label for="textEn">Guide English</label>
+                <textarea id="textEn" name="textEn" required></textarea>
+              </div>
+              <div class="field">
+                <label for="textZh">说明 中文</label>
+                <textarea id="textZh" name="textZh" required></textarea>
+              </div>
+              <div class="field">
+                <label for="textVi">Hướng dẫn Tiếng Việt</label>
+                <textarea id="textVi" name="textVi" required></textarea>
+              </div>
+              <div class="field">
+                <label for="textNe">जानकारी नेपाली</label>
+                <textarea id="textNe" name="textNe" required></textarea>
+              </div>
+              <div class="field">
+                <label for="textMy">လမ်းညွှန် မြန်မာ</label>
+                <textarea id="textMy" name="textMy" required></textarea>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button class="primary-action" type="submit">保存</button>
+              <button type="button" id="duplicateButton">複製して追加</button>
+              <button class="danger-action" type="button" id="deleteButton">削除</button>
+              <button type="button" id="resetButton">初期データに戻す</button>
+            </div>
+            <p class="save-message" id="saveMessage" role="status"></p>
+          </form>
+        </section>
+      </section>
+    </main>
+
+    <script src="./guide-data-fallback.js"></script>
+    <script src="./admin.js"></script>
+  </body>
+</html>
